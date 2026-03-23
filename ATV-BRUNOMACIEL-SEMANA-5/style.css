@@ -1,0 +1,88 @@
+/* BOX MODEL */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+}
+
+/* HEADER */
+.header {
+    background: #333;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* MENU */
+.menu ul {
+    display: flex;
+    list-style: none;
+}
+
+.menu ul li {
+    margin: 0 10px;
+}
+
+.menu ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* BANNER */
+.banner img {
+    width: 100%;
+    display: block;
+}
+
+/* PRODUTOS */
+.produtos {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.produto {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+/* COMBINAÇÃO DE SELETORES */
+.produtos .produto img {
+    width: 100%;
+}
+
+/* POSITION */
+.produto button {
+    position: relative;
+    top: 10px;
+}
+
+/* SOBRE */
+.sobre {
+    padding: 20px;
+}
+
+/* FORMULÁRIO */
+.formulario {
+    padding: 20px;
+}
+
+.formulario form {
+    display: flex;
+    flex-direction: column;
+}
+
+.formulario input {
+    margin: 5px 0;
+    padding: 10px;
+}
+
+/* FOOTER */
+.footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
